@@ -26,5 +26,5 @@ Open `js/config.js`:
 | `js/`, `css/` | Code and styles |
 
 ## Voice
-The course voice is **Michelle (US)** from text-to-speech.online. Her clips go in `assets/audio/` and are listed in `data/clips.js`. **Until the clips are added, the site speaks with the device's own English voice**, so everything already works.
+All 340 clips are the **Michelle (US)** voice from text-to-speech.online, saved in `assets/audio/` and listed in `data/clips.js`.
 To add a phrase: generate it with Michelle, put the MP3 in `assets/audio/`, and add a line to `data/clips.js`. Text without a clip uses the device's own English voice.
