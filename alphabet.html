@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alfabe · English Academy</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💬</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<div class="hero"><div class="icon" id="ic">🔤</div><div><div class="eyebrow" id="eb">26 harf</div><h1 id="t">Alfabe Ses Tahtası</h1></div></div>
+<p>Harfe dokun: önce harfin adını, sonra örnek kelimeyi duyarsın.</p>
+<div class="row" style="justify-content:space-between;margin-top:1rem"><div class="tabs"><button id="modeLearn" class="on">Öğren</button><button id="modeQuiz">Dinle ve Seç</button></div><div class="legend" style="margin:0"><span>Türkçeye yakın</span><span class="sp">Dikkat, farklı</span></div></div>
+<div id="learn" class="card"><div class="grid" id="grid"></div><div id="info" class="hint" style="margin-top:1rem">Başlamak için bir harfe dokun 👆</div></div>
+<div id="quiz" class="card" hidden><div class="progress"><i id="bar" style="width:0"></i></div><div class="qmeta"><span id="qn"></span><span id="sc"></span></div>
+<p class="row center" style="margin:1rem 0"><button id="again">🔊 Tekrar çal</button></p><div class="grid" id="qgrid"></div></div>
+</main>
+<script src="js/config.js"></script>
+<script src="data/lessons.js"></script>
+<script src="data/practice.js"></script>
+<script src="data/clips.js"></script>
+<script src="js/app.js"></script>
+<script src="js/alphabet.js"></script>
+</body>
+</html>
